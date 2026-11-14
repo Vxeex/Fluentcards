@@ -1,6 +1,36 @@
 {
   "blog": [
     {
+      "slug": "learning-sign-language-as-an-adult-hearing-learner",
+      "title": "Your Hands Can Learn a Language Too: What Happens When You Study a Sign Language as an Adult",
+      "date": "2026-11-14",
+      "tags": [
+        "sign-language",
+        "bimodal-bilingualism",
+        "M2L2",
+        "sign-phonology",
+        "handshape",
+        "location",
+        "movement",
+        "orientation",
+        "iconicity",
+        "enactment",
+        "motor-encoding",
+        "production-effect",
+        "ortega-morgan",
+        "karadoller",
+        "morett",
+        "emmorey",
+        "schoenstrom",
+        "asl",
+        "bsl",
+        "deaf-community",
+        "spatial-grammar",
+        "technique",
+        "science"
+      ]
+    },
+    {
       "slug": "context-dependent-memory-left-it-in-the-room",
       "title": "You Didn't Forget It, You Left It in the Room: The Science of Context-Dependent Memory",
       "date": "2026-11-12",
@@ -1162,6 +1192,45 @@
     }
   ],
   "stories": [
+    {
+      "slug": "machado-de-assis-self-taught-four-languages",
+      "title": "Machado de Assis: The Typesetter's Apprentice Who Taught Himself Four Languages and Wrote Brazil's Greatest Novel",
+      "date": "2026-11-14",
+      "tags": [
+        "self-education",
+        "Brazil",
+        "Rio-de-Janeiro",
+        "Morro-do-Livramento",
+        "Sao-Cristovao",
+        "Portuguese",
+        "Latin",
+        "French",
+        "English",
+        "German",
+        "Greek",
+        "polyglot",
+        "autodidact",
+        "typesetter",
+        "proofreader",
+        "Imprensa-Oficial",
+        "Correio-Mercantil",
+        "Paula-Brito",
+        "Jose-de-Alencar",
+        "Silveira-Sarmento",
+        "translation",
+        "Hugo",
+        "Dickens",
+        "Poe",
+        "Bras-Cubas",
+        "Dom-Casmurro",
+        "Brazilian-Academy-of-Letters",
+        "slavery",
+        "barriers-to-education",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "anton-wilhelm-amo-latin-african-philosopher",
       "title": "Anton Wilhelm Amo: The Child Taken From Axim Who Argued for African Rights in Latin",
