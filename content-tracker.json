@@ -1,6 +1,38 @@
 {
   "blog": [
     {
+      "slug": "eye-movements-second-language-reading",
+      "title": "Your Eyes Don't Read Word by Word: What Eye-Tracking Reveals About Reading in a Second Language",
+      "date": "2026-11-27",
+      "tags": [
+        "eye-movements",
+        "eye-tracking",
+        "fixations",
+        "saccades",
+        "regressions",
+        "perceptual-span",
+        "parafoveal-preview",
+        "word-skipping",
+        "word-identification-span",
+        "reading-fluency",
+        "reading-rate",
+        "timed-reading",
+        "repeated-reading",
+        "mcconkie-rayner",
+        "rayner",
+        "cop-drieghe-duyck",
+        "whitford-titone",
+        "chang",
+        "chung-nation",
+        "macalister",
+        "nation",
+        "second-language-reading",
+        "reading",
+        "science",
+        "technique"
+      ]
+    },
+    {
       "slug": "learning-sign-language-as-an-adult-hearing-learner",
       "title": "Your Hands Can Learn a Language Too: What Happens When You Study a Sign Language as an Adult",
       "date": "2026-11-14",
@@ -1192,6 +1224,40 @@
     }
   ],
   "stories": [
+    {
+      "slug": "constance-garnett-taught-herself-russian",
+      "title": "Constance Garnett: The Woman Who Taught Herself Russian at Thirty and Gave England Tolstoy",
+      "date": "2026-11-27",
+      "tags": [
+        "self-education",
+        "UK",
+        "England",
+        "Brighton",
+        "London",
+        "Newnham-College",
+        "Cambridge",
+        "women",
+        "barriers-to-education",
+        "classics",
+        "Russian",
+        "Turgenev",
+        "Chekhov",
+        "Tolstoy",
+        "Dostoevsky",
+        "Goncharov",
+        "translation",
+        "literary-translation",
+        "interlinear-glossing",
+        "dictionary",
+        "native-speaker-feedback",
+        "late-starter",
+        "adult-learning",
+        "reading-volume",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "machado-de-assis-self-taught-four-languages",
       "title": "Machado de Assis: The Typesetter's Apprentice Who Taught Himself Four Languages and Wrote Brazil's Greatest Novel",
