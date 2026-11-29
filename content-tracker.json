@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "dyslexia-adhd-second-language-learning",
+      "title": "When Languages Are Harder: What Research Says About Dyslexia, ADHD and Second-Language Learning",
+      "date": "2026-11-29",
+      "tags": [
+        "specific-learning-differences",
+        "dyslexia",
+        "adhd",
+        "spld",
+        "kormos",
+        "kosak-babuder",
+        "phonological-processing",
+        "linguistic-coding-differences",
+        "sparks-ganschow",
+        "working-memory",
+        "lexical-access",
+        "read-aloud",
+        "accommodations",
+        "reading",
+        "listening",
+        "strategy-instruction",
+        "science"
+      ]
+    },
+    {
       "slug": "eye-movements-second-language-reading",
       "title": "Your Eyes Don't Read Word by Word: What Eye-Tracking Reveals About Reading in a Second Language",
       "date": "2026-11-27",
@@ -1224,6 +1248,37 @@
     }
   ],
   "stories": [
+    {
+      "slug": "george-eliot-self-taught-german-translator",
+      "title": "George Eliot: The Girl Who Left School at Sixteen, Taught Herself German and Translated the Book That Scandalized England",
+      "date": "2026-11-29",
+      "tags": [
+        "self-education",
+        "UK",
+        "England",
+        "Warwickshire",
+        "Nuneaton",
+        "Coventry",
+        "Geneva",
+        "women",
+        "German",
+        "Italian",
+        "Latin",
+        "Greek",
+        "Hebrew",
+        "translation",
+        "literary-translation",
+        "Strauss",
+        "Feuerbach",
+        "Spinoza",
+        "barriers-to-education",
+        "autodidact",
+        "victorian",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "constance-garnett-taught-herself-russian",
       "title": "Constance Garnett: The Woman Who Taught Herself Russian at Thirty and Gave England Tolstoy",
