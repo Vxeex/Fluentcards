@@ -1,6 +1,31 @@
 {
   "blog": [
     {
+      "slug": "semantic-sets-word-lists-interference",
+      "title": "Apple, Banana, Cherry: Why Themed Word Lists Are Harder Than They Look",
+      "date": "2026-12-01",
+      "tags": [
+        "semantic-sets",
+        "lexical-sets",
+        "interference",
+        "vocabulary",
+        "tinkham",
+        "waring",
+        "erten-tekin",
+        "nation",
+        "ishii",
+        "sun-fang",
+        "papathanasiou",
+        "thematic-clustering",
+        "flashcards",
+        "deck-design",
+        "spacing",
+        "delayed-testing",
+        "science",
+        "technique"
+      ]
+    },
+    {
       "slug": "dyslexia-adhd-second-language-learning",
       "title": "When Languages Are Harder: What Research Says About Dyslexia, ADHD and Second-Language Learning",
       "date": "2026-11-29",
@@ -1248,6 +1273,35 @@
     }
   ],
   "stories": [
+    {
+      "slug": "susie-king-taylor-secret-school-literacy",
+      "title": "Susie King Taylor: The Girl Who Learned to Read in a Secret Kitchen and Then Taught an Army",
+      "date": "2026-12-01",
+      "tags": [
+        "self-education",
+        "USA",
+        "Georgia",
+        "Savannah",
+        "Liberty-County",
+        "St-Simons-Island",
+        "Gullah",
+        "literacy",
+        "slavery",
+        "abolition",
+        "underground-education",
+        "Civil-War",
+        "33rd-USCT",
+        "nurse",
+        "teaching",
+        "autobiography",
+        "memoir",
+        "barriers-to-education",
+        "women",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "george-eliot-self-taught-german-translator",
       "title": "George Eliot: The Girl Who Left School at Sixteen, Taught Herself German and Translated the Book That Scandalized England",
