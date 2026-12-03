@@ -1,6 +1,32 @@
 {
   "blog": [
     {
+      "slug": "reading-while-listening-audio-assisted-reading",
+      "title": "Two Channels, One Text: The Science of Reading While Listening",
+      "date": "2026-12-03",
+      "tags": [
+        "reading-while-listening",
+        "audio-assisted-reading",
+        "dual-modal",
+        "comprehension",
+        "pacing",
+        "eye-tracking",
+        "vocabulary",
+        "fluency",
+        "repeated-reading",
+        "clinton-lisell",
+        "conklin",
+        "teng",
+        "wei-hu",
+        "vu-peters",
+        "brown-waring",
+        "serrano-huang",
+        "chang-millett",
+        "science",
+        "technique"
+      ]
+    },
+    {
       "slug": "semantic-sets-word-lists-interference",
       "title": "Apple, Banana, Cherry: Why Themed Word Lists Are Harder Than They Look",
       "date": "2026-12-01",
@@ -1273,6 +1299,34 @@
     }
   ],
   "stories": [
+    {
+      "slug": "malcolm-x-dictionary-prison-self-education",
+      "title": "Malcolm X: The Dropout Who Copied a Dictionary by Hand and Taught Himself to Read",
+      "date": "2026-12-03",
+      "tags": [
+        "self-education",
+        "USA",
+        "Omaha",
+        "Nebraska",
+        "Lansing",
+        "Michigan",
+        "Charlestown",
+        "Norfolk-Prison-Colony",
+        "literacy",
+        "dictionary",
+        "vocabulary",
+        "prison-education",
+        "Civil-Rights",
+        "Nation-of-Islam",
+        "Oxford-Union",
+        "autobiography",
+        "Alex-Haley",
+        "barriers-to-education",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "susie-king-taylor-secret-school-literacy",
       "title": "Susie King Taylor: The Girl Who Learned to Read in a Secret Kitchen and Then Taught an Army",
