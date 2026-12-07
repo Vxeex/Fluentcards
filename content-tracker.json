@@ -1,6 +1,27 @@
 {
   "blog": [
     {
+      "slug": "discourse-markers-small-words-fluency",
+      "title": "You Know, Like, Well: The Small Words That Make You Sound Fluent",
+      "date": "2026-12-07",
+      "tags": [
+        "discourse-markers",
+        "discourse-marker",
+        "spoken-grammar",
+        "fluency",
+        "pragmatic-fossilization",
+        "fung-carter",
+        "hellermann-vergun",
+        "romero-trillo",
+        "hernandez",
+        "tsai-chu",
+        "interactional-competence",
+        "speaking",
+        "technique",
+        "science"
+      ]
+    },
+    {
       "slug": "pretesting-effect-guess-before-you-study",
       "title": "Guess First: The Science of Pretesting (and Why Being Wrong Helps You Learn)",
       "date": "2026-12-05",
@@ -1331,6 +1352,35 @@
     }
   ],
   "stories": [
+    {
+      "slug": "sugita-genpaku-dutch-anatomy-no-dictionary",
+      "title": "Sugita Genpaku: The Doctor Who Translated a Dutch Anatomy Book With No Dictionary and No Teacher",
+      "date": "2026-12-07",
+      "tags": [
+        "self-education",
+        "Japan",
+        "Edo",
+        "Obama-domain",
+        "rangaku",
+        "Dutch",
+        "sakoku",
+        "Nagasaki",
+        "Dejima",
+        "translation",
+        "anatomy",
+        "Kaitai-Shinsho",
+        "Sugita-Genpaku",
+        "Maeno-Ryotaku",
+        "Nakagawa-Junan",
+        "Kulmus",
+        "terminology-coining",
+        "lexicography",
+        "barriers-to-education",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "sol-plaatje-setswana-shakespeare-autodidact",
       "title": "Sol Plaatje: The Boy Who Left School at Standard Three and Taught Himself to Read Shakespeare Into Setswana",
