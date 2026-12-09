@@ -1,6 +1,31 @@
 {
   "blog": [
     {
+      "slug": "loanword-shortcut-free-vocabulary-traps",
+      "title": "The Vocabulary You Already Own: What Loanwords Really Give You (and Where They Betray You)",
+      "date": "2026-12-09",
+      "tags": [
+        "loanwords",
+        "gairaigo",
+        "wasei-eigo",
+        "pseudo-anglicism",
+        "konglish",
+        "denglisch",
+        "cognates",
+        "false-friends",
+        "semantic-shift",
+        "daulton",
+        "garland",
+        "nakao",
+        "japanese",
+        "german",
+        "korean",
+        "vocabulary",
+        "deck-design",
+        "science"
+      ]
+    },
+    {
       "slug": "discourse-markers-small-words-fluency",
       "title": "You Know, Like, Well: The Small Words That Make You Sound Fluent",
       "date": "2026-12-07",
@@ -1352,6 +1377,42 @@
     }
   ],
   "stories": [
+    {
+      "slug": "lady-mary-wortley-montagu-self-taught-latin-turkish",
+      "title": "Lady Mary Wortley Montagu: The Girl Who Stole Latin From a Library, Then Learned Turkish in the Bath-House",
+      "date": "2026-12-09",
+      "tags": [
+        "self-education",
+        "UK",
+        "England",
+        "Nottinghamshire",
+        "Thoresby-Hall",
+        "Holme-Pierrepont",
+        "London",
+        "Constantinople",
+        "Adrianople",
+        "Pera",
+        "Turkey",
+        "Ottoman-Empire",
+        "Latin",
+        "Turkish",
+        "Italian",
+        "French",
+        "women",
+        "autodidact",
+        "smallpox",
+        "inoculation",
+        "variolation",
+        "Turkish-Embassy-Letters",
+        "Mary-Astell",
+        "language-attrition",
+        "language-contact",
+        "barriers-to-education",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "sugita-genpaku-dutch-anatomy-no-dictionary",
       "title": "Sugita Genpaku: The Doctor Who Translated a Dutch Anatomy Book With No Dictionary and No Teacher",
