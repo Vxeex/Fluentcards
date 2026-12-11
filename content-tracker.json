@@ -1,6 +1,33 @@
 {
   "blog": [
     {
+      "slug": "speed-listening-time-compressed-speech",
+      "title": "Listening at 1.5×: What Speed Listening Actually Does to Your Ears",
+      "date": "2026-12-11",
+      "tags": [
+        "speed-listening",
+        "time-compressed-speech",
+        "accelerated-speech",
+        "playback-speed",
+        "speech-rate",
+        "listening",
+        "comprehension",
+        "working-memory",
+        "auditory-working-memory",
+        "adaptation",
+        "transfer",
+        "griffiths",
+        "dupoux-green",
+        "maruyama",
+        "yonezaki",
+        "kajiura",
+        "krokar",
+        "transcript",
+        "technique",
+        "science"
+      ]
+    },
+    {
       "slug": "loanword-shortcut-free-vocabulary-traps",
       "title": "The Vocabulary You Already Own: What Loanwords Really Give You (and Where They Betray You)",
       "date": "2026-12-09",
@@ -1377,6 +1404,42 @@
     }
   ],
   "stories": [
+    {
+      "slug": "guaman-poma-broken-spanish-chronicle",
+      "title": "Felipe Guaman Poma: The Nobleman Who Wrote 1,189 Pages in a Spanish He Never Fully Mastered",
+      "date": "2026-12-11",
+      "tags": [
+        "self-education",
+        "Peru",
+        "Ayacucho",
+        "Lucanas",
+        "Huamanga",
+        "Lima",
+        "Andes",
+        "Quechua",
+        "Aru",
+        "Aymara",
+        "Spanish",
+        "second-language-writing",
+        "interpreter",
+        "translation",
+        "chronicle",
+        "Nueva-Coronica",
+        "line-drawings",
+        "colonial",
+        "Copenhagen",
+        "Danish-Royal-Library",
+        "Pietschmann",
+        "Adorno",
+        "Murra",
+        "Murua",
+        "Taki-Unquy",
+        "barriers-to-education",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "lady-mary-wortley-montagu-self-taught-latin-turkish",
       "title": "Lady Mary Wortley Montagu: The Girl Who Stole Latin From a Library, Then Learned Turkish in the Bath-House",
