@@ -1,6 +1,34 @@
 {
   "blog": [
     {
+      "slug": "numbers-language-inside-language",
+      "title": "Numbers Are a Language Inside a Language: Why They Go Missing First",
+      "date": "2026-12-13",
+      "tags": [
+        "numbers",
+        "number-words",
+        "digits",
+        "arithmetic",
+        "bilingual-arithmetic",
+        "exact-vs-approximate",
+        "spelke-tsivkin",
+        "dehaene",
+        "digit-span",
+        "working-memory",
+        "phonological-loop",
+        "counters",
+        "classifiers",
+        "interpreting",
+        "chincotta-underwood",
+        "ellis-hennelly",
+        "stigler",
+        "frenck-mestre",
+        "format-sensitivity",
+        "science",
+        "technique"
+      ]
+    },
+    {
       "slug": "speed-listening-time-compressed-speech",
       "title": "Listening at 1.5×: What Speed Listening Actually Does to Your Ears",
       "date": "2026-12-11",
@@ -1404,6 +1432,39 @@
     }
   ],
   "stories": [
+    {
+      "slug": "taha-hussein-forgot-the-quran",
+      "title": "Taha Hussein: The Boy Who Forgot the Qur'an and Became the Dean of Arabic Literature",
+      "date": "2026-12-13",
+      "tags": [
+        "self-education",
+        "Egypt",
+        "Minya",
+        "Maghagha",
+        "Cairo",
+        "Al-Azhar",
+        "Cairo-University",
+        "Montpellier",
+        "Sorbonne",
+        "Paris",
+        "Arabic",
+        "classical-Arabic",
+        "diglossia",
+        "French",
+        "Latin",
+        "blindness",
+        "disability",
+        "autodidact",
+        "adult-learning",
+        "free-education",
+        "The-Days",
+        "Nobel",
+        "barriers-to-education",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "guaman-poma-broken-spanish-chronicle",
       "title": "Felipe Guaman Poma: The Nobleman Who Wrote 1,189 Pages in a Spanish He Never Fully Mastered",
