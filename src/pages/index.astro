@@ -55,14 +55,14 @@ import ThemeInit from "../components/ThemeInit.astro"
         <span class="text-xs font-bold uppercase tracking-wider text-primary">New This Week</span>
       </div>
         <div class="flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-4 text-sm min-w-0 w-full sm:w-auto">
-          <a href="/blog/numbers-language-inside-language/" class="group flex items-center gap-1.5 hover:text-primary transition-colors">
+          <a href="/blog/what-it-means-to-know-a-word/" class="group flex items-center gap-1.5 hover:text-primary transition-colors">
             <span class="px-1.5 py-0.5 bg-primary/10 text-primary text-[10px] font-bold rounded uppercase shrink-0">Blog</span>
-            <span class="font-semibold text-slate-700 dark:text-slate-300 group-hover:text-primary leading-snug">Numbers Are a Language Inside a Language: Why They Go Missing First</span>
+            <span class="font-semibold text-slate-700 dark:text-slate-300 group-hover:text-primary leading-snug">You Know the Translation, Not the Word: What It Actually Means to Know a Word</span>
           </a>
           <span class="hidden sm:inline text-slate-300 dark:text-slate-600 shrink-0">·</span>
-          <a href="/stories/taha-hussein-forgot-the-quran/" class="group flex items-center gap-1.5 hover:text-primary transition-colors">
+          <a href="/stories/anna-julia-cooper-argued-her-way-into-latin/" class="group flex items-center gap-1.5 hover:text-primary transition-colors">
             <span class="px-1.5 py-0.5 bg-teal-400/10 text-teal-600 dark:text-teal-400 text-[10px] font-bold rounded uppercase shrink-0">Story</span>
-            <span class="font-semibold text-slate-700 dark:text-slate-300 group-hover:text-primary leading-snug">Taha Hussein: The Boy Who Forgot the Qur'an and Became the Dean of Arabic Literature</span>
+            <span class="font-semibold text-slate-700 dark:text-slate-300 group-hover:text-primary leading-snug">Anna Julia Cooper: The Girl Who Argued Her Way Into Latin, Then Took a Doctorate in French at 66</span>
           </a>
         </div>
     </div>
@@ -306,20 +306,34 @@ import ThemeInit from "../components/ThemeInit.astro"
 
 
     <!-- Featured story (full width) -->
-    <a href="/stories/taha-hussein-forgot-the-quran/" class="group block mb-5 bg-gradient-to-br from-primary/5 to-teal-400/5 dark:from-primary/10 dark:to-teal-400/5 rounded-2xl border-2 border-primary/30 p-8 hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300 reveal-pop relative overflow-hidden">
+    <a href="/stories/anna-julia-cooper-argued-her-way-into-latin/" class="group block mb-5 bg-gradient-to-br from-primary/5 to-teal-400/5 dark:from-primary/10 dark:to-teal-400/5 rounded-2xl border-2 border-primary/30 p-8 hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300 reveal-pop relative overflow-hidden">
       <span class="absolute top-4 right-4 bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">New</span>
       <span class="inline-block bg-gradient-to-r from-primary/20 to-teal-400/20 text-primary px-3 py-0.5 rounded-full text-xs font-bold border border-primary/20 mb-4">Stories</span>
-      <h3 class="text-2xl sm:text-3xl font-bold text-slate-800 dark:text-slate-200 mb-3 group-hover:text-primary transition-colors">Taha Hussein: The Boy Who Forgot the Qur'an and Became the Dean of Arabic Literature</h3>
-      <p class="text-slate-500 dark:text-slate-400 leading-relaxed">Blind from the age of two, he memorized the Qur'an before he was nine and then lost it in a single afternoon. He learned French and Latin at twenty-five, took two doctorates at Cairo and the Sorbonne, wrote more than sixty books, and made Egyptian schooling free.</p>
+      <h3 class="text-2xl sm:text-3xl font-bold text-slate-800 dark:text-slate-200 mb-3 group-hover:text-primary transition-colors">Anna Julia Cooper: The Girl Who Argued Her Way Into Latin, Then Took a Doctorate in French at 66</h3>
+      <p class="text-slate-500 dark:text-slate-400 leading-relaxed">Born enslaved in Raleigh, she petitioned the boys' school for a place in the Greek and Latin classes, taught Latin for decades in Washington, and at sixty-six defended a doctoral thesis written in French at the Sorbonne on French attitudes to slavery.</p>
     </a>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-      <!-- Numbers (newest blog) -->
-      <a href="/blog/numbers-language-inside-language/" class="group bg-white/80 dark:bg-surface-card/80 backdrop-blur-sm rounded-2xl border-2 border-primary/30 p-6 hover:border-primary hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300 reveal-pop delay-1 relative">
+      <!-- Knowing a word (newest blog) -->
+      <a href="/blog/what-it-means-to-know-a-word/" class="group bg-white/80 dark:bg-surface-card/80 backdrop-blur-sm rounded-2xl border-2 border-primary/30 p-6 hover:border-primary hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300 reveal-pop delay-1 relative">
         <span class="absolute -top-2.5 -right-2.5 bg-primary text-white text-[10px] font-bold py-1 px-2 rounded-full uppercase tracking-wider">New</span>
+        <span class="inline-block bg-gradient-to-r from-primary/20 to-teal-400/20 text-primary px-3 py-0.5 rounded-full text-xs font-bold mb-4 border border-primary/20">Vocabulary</span>
+        <h3 class="text-base font-bold text-slate-800 dark:text-slate-200 mb-2 leading-snug group-hover:text-primary transition-colors">You Know the Translation, Not the Word: What It Actually Means to Know a Word</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed line-clamp-2">Nation's framework lists nine things you can know about one word, and most decks test one. A 2004 study of 435 learners found recognition beat recall at every frequency level; a 2020 study found recognition is acquired before recall for every component. Includes the four-card pattern.</p>
+      </a>
+
+      <!-- Numbers (previous blog) -->
+      <a href="/blog/numbers-language-inside-language/" class="group bg-white/80 dark:bg-surface-card/80 backdrop-blur-sm rounded-2xl border border-slate-200 dark:border-slate-600 p-6 hover:border-primary hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300 reveal-pop delay-1 relative">
         <span class="inline-block bg-gradient-to-r from-primary/20 to-teal-400/20 text-primary px-3 py-0.5 rounded-full text-xs font-bold mb-4 border border-primary/20">Science</span>
         <h3 class="text-base font-bold text-slate-800 dark:text-slate-200 mb-2 leading-snug group-hover:text-primary transition-colors">Numbers Are a Language Inside a Language: Why They Go Missing First</h3>
         <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed line-clamp-2">Exact arithmetic carries a language tag: bilinguals solved trained problems faster in the language they learned them in, while estimates transferred freely. Welsh digits cost a digit of span, Chinese digits buy one. Includes a four-week number protocol.</p>
+      </a>
+
+      <!-- Taha Hussein (previous featured story) -->
+      <a href="/stories/taha-hussein-forgot-the-quran/" class="group bg-white/80 dark:bg-surface-card/80 backdrop-blur-sm rounded-2xl border border-slate-200 dark:border-slate-600 p-6 hover:border-primary hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300 reveal-pop delay-1 relative">
+        <span class="inline-block bg-gradient-to-r from-primary/20 to-teal-400/20 text-primary px-3 py-0.5 rounded-full text-xs font-bold mb-4 border border-primary/20">Stories</span>
+        <h3 class="text-base font-bold text-slate-800 dark:text-slate-200 mb-2 leading-snug group-hover:text-primary transition-colors">Taha Hussein: The Boy Who Forgot the Qur'an and Became the Dean of Arabic Literature</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed line-clamp-2">Blind from the age of two, he memorized the Qur'an before he was nine and then lost it in a single afternoon. He learned French and Latin at twenty-five, took two doctorates at Cairo and the Sorbonne, wrote more than sixty books, and made Egyptian schooling free.</p>
       </a>
 
       <!-- Guaman Poma (previous featured story) -->

@@ -1,6 +1,28 @@
 {
   "blog": [
     {
+      "slug": "what-it-means-to-know-a-word",
+      "title": "You Know the Translation, Not the Word: What It Actually Means to Know a Word",
+      "date": "2026-12-15",
+      "tags": [
+        "knowing-a-word",
+        "word-knowledge",
+        "nation",
+        "vocabulary-depth",
+        "receptive-productive",
+        "recognition-recall",
+        "collocations",
+        "register",
+        "lexical-quality",
+        "learning-burden",
+        "flashcards",
+        "deck-design",
+        "vocabulary",
+        "science",
+        "technique"
+      ]
+    },
+    {
       "slug": "numbers-language-inside-language",
       "title": "Numbers Are a Language Inside a Language: Why They Go Missing First",
       "date": "2026-12-13",
@@ -1432,6 +1454,31 @@
     }
   ],
   "stories": [
+    {
+      "slug": "anna-julia-cooper-argued-her-way-into-latin",
+      "title": "Anna Julia Cooper: The Girl Who Argued Her Way Into Latin, Then Took a Doctorate in French at 66",
+      "date": "2026-12-15",
+      "tags": [
+        "self-education",
+        "USA",
+        "North-Carolina",
+        "Raleigh",
+        "St-Augustines",
+        "Oberlin",
+        "Washington-DC",
+        "Paris",
+        "Sorbonne",
+        "Latin",
+        "Greek",
+        "French",
+        "women",
+        "slavery",
+        "barriers-to-education",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "taha-hussein-forgot-the-quran",
       "title": "Taha Hussein: The Boy Who Forgot the Qur'an and Became the Dean of Arabic Literature",
