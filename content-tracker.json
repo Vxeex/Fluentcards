@@ -1,6 +1,27 @@
 {
   "blog": [
     {
+      "slug": "ai-chatbots-language-learning-research",
+      "title": "The Fluent Feeling: What Research Actually Says About Practicing a Language With AI Chatbots",
+      "date": "2026-12-17",
+      "tags": [
+        "chatbots",
+        "ai",
+        "llm",
+        "speaking",
+        "willingness-to-communicate",
+        "speaking-anxiety",
+        "meta-analysis",
+        "cognitive-offloading",
+        "generation-effect",
+        "illusion-of-competence",
+        "feedback",
+        "flashcards",
+        "technique",
+        "science"
+      ]
+    },
+    {
       "slug": "what-it-means-to-know-a-word",
       "title": "You Know the Translation, Not the Word: What It Actually Means to Know a Word",
       "date": "2026-12-15",
@@ -1454,6 +1475,38 @@
     }
   ],
   "stories": [
+    {
+      "slug": "elias-lonnrot-walked-the-forests-finnish-language",
+      "title": "Elias Lönnrot: The Tailor's Son Who Walked the Forests and Gave Finland Its Written Language",
+      "date": "2026-12-17",
+      "tags": [
+        "self-education",
+        "Finland",
+        "Sammatti",
+        "Kajaani",
+        "Karelia",
+        "Lapland",
+        "Estonia",
+        "Finnish",
+        "Karelian",
+        "Swedish",
+        "Kalevala",
+        "Kanteletar",
+        "Kantele",
+        "oral-poetry",
+        "lexicography",
+        "neologisms",
+        "translation",
+        "Kalevala-Day",
+        "Arhippa-Perttunen",
+        "Finnish-Literature-Society",
+        "poverty",
+        "barriers-to-education",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "anna-julia-cooper-argued-her-way-into-latin",
       "title": "Anna Julia Cooper: The Girl Who Argued Her Way Into Latin, Then Took a Doctorate in French at 66",
