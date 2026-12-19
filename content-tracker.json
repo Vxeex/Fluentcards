@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "irrelevant-speech-effect-background-noise-study",
+      "title": "The Sound You Can't Ignore: The Science of the Irrelevant Speech Effect (and What to Study With Instead)",
+      "date": "2026-12-19",
+      "tags": [
+        "irrelevant-speech-effect",
+        "irrelevant-sound-effect",
+        "background-music",
+        "lyrics",
+        "study-environment",
+        "working-memory",
+        "phonological-loop",
+        "changing-state",
+        "salame-baddeley",
+        "jones",
+        "ellermeier-zimmer",
+        "vasilev",
+        "perham-currie",
+        "attention",
+        "noise",
+        "technique",
+        "science"
+      ]
+    },
+    {
       "slug": "ai-chatbots-language-learning-research",
       "title": "The Fluent Feeling: What Research Actually Says About Practicing a Language With AI Chatbots",
       "date": "2026-12-17",
@@ -1475,6 +1499,44 @@
     }
   ],
   "stories": [
+    {
+      "slug": "moses-mendelssohn-self-taught-latin-german-socrates",
+      "title": "Moses Mendelssohn: The Scribe's Son Who Taught Himself Latin With a Dictionary and Became the German Socrates",
+      "date": "2026-12-19",
+      "tags": [
+        "self-education",
+        "Germany",
+        "Dessau",
+        "Anhalt-Dessau",
+        "Berlin",
+        "Rosenthal-Gate",
+        "Spandauer-Strasse",
+        "Hebrew",
+        "Yiddish",
+        "Latin",
+        "Greek",
+        "French",
+        "English",
+        "German",
+        "High-German",
+        "Maimonides",
+        "Talmud",
+        "Lessing",
+        "Biur",
+        "Pentateuch",
+        "translation",
+        "Haskalah",
+        "Phaedo",
+        "Jerusalem",
+        "Kohelet-Musar",
+        "poverty",
+        "disability",
+        "barriers-to-education",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "elias-lonnrot-walked-the-forests-finnish-language",
       "title": "Elias Lönnrot: The Tailor's Son Who Walked the Forests and Gave Finland Its Written Language",
