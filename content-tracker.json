@@ -1,6 +1,34 @@
 {
   "blog": [
     {
+      "slug": "involvement-load-hypothesis-tasks-flashcards",
+      "title": "What You Make the Word Do: The Involvement Load Hypothesis and Why Some Tasks Teach More Than Others",
+      "date": "2026-12-21",
+      "tags": [
+        "involvement-load-hypothesis",
+        "involvement-load",
+        "task-induced-involvement",
+        "need",
+        "search",
+        "evaluation",
+        "laufer",
+        "hulstijn",
+        "yanagisawa-webb",
+        "kim",
+        "keating",
+        "folse",
+        "zou",
+        "nation-webb",
+        "technique-feature-analysis",
+        "retrieval",
+        "flashcards",
+        "deck-design",
+        "vocabulary",
+        "science",
+        "technique"
+      ]
+    },
+    {
       "slug": "irrelevant-speech-effect-background-noise-study",
       "title": "The Sound You Can't Ignore: The Science of the Irrelevant Speech Effect (and What to Study With Instead)",
       "date": "2026-12-19",
@@ -1499,6 +1527,45 @@
     }
   ],
   "stories": [
+    {
+      "slug": "david-livingstone-latin-grammar-spinning-jenny",
+      "title": "David Livingstone: The Mill Boy Who Bought a Latin Grammar With His First Week's Wages and Read It Over the Spinning-Jenny",
+      "date": "2026-12-21",
+      "tags": [
+        "self-education",
+        "Scotland",
+        "Blantyre",
+        "Lanarkshire",
+        "Glasgow",
+        "Anderson-College",
+        "Cape-Town",
+        "Kuruman",
+        "Lepelole",
+        "Lake-Bangweulu",
+        "Zambia",
+        "Chitambo",
+        "Latin",
+        "Ruddiman",
+        "Greek",
+        "Dutch",
+        "Tswana",
+        "Hebrew",
+        "Ongar",
+        "Sechele",
+        "Bakwains",
+        "Kalahari",
+        "Zambezi",
+        "Victoria-Falls",
+        "Westminster-Abbey",
+        "Livingstone",
+        "spinning-jenny",
+        "missionary",
+        "barriers-to-education",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "moses-mendelssohn-self-taught-latin-german-socrates",
       "title": "Moses Mendelssohn: The Scribe's Son Who Taught Himself Latin With a Dictionary and Became the German Socrates",
