@@ -1,6 +1,30 @@
 {
   "blog": [
     {
+      "slug": "metaphor-awareness-idiom-learning",
+      "title": "Bite Someone's Head Off: What Metaphor Awareness Does for Idioms, and Where It Stops",
+      "date": "2026-12-23",
+      "tags": [
+        "conceptual-metaphor",
+        "metaphor-awareness",
+        "idiom-learning",
+        "etymological-elaboration",
+        "boers",
+        "kovecses-szabo",
+        "lakoff-johnson",
+        "boers-eyckmans-stengers",
+        "liu-2003",
+        "dual-coding",
+        "pictorial-elucidation",
+        "idioms",
+        "vocabulary",
+        "deck-design",
+        "flashcards",
+        "technique",
+        "science"
+      ]
+    },
+    {
       "slug": "involvement-load-hypothesis-tasks-flashcards",
       "title": "What You Make the Word Do: The Involvement Load Hypothesis and Why Some Tasks Teach More Than Others",
       "date": "2026-12-21",
@@ -1527,6 +1551,37 @@
     }
   ],
   "stories": [
+    {
+      "slug": "comenius-orphan-started-school-at-sixteen",
+      "title": "John Amos Comenius: The Orphan Who Started School at Sixteen and Taught Europe Its Languages",
+      "date": "2026-12-23",
+      "tags": [
+        "self-education",
+        "Moravia",
+        "Czech",
+        "bohemian-brethren",
+        "two-languages",
+        "Janua-Linguarum-Reserata",
+        "Orbis-Pictus",
+        "Schola-Ludus",
+        "janua",
+        "orbis",
+        "comenius",
+        "komensky",
+        "exile",
+        "orphan",
+        "plague",
+        "poverty",
+        "barriers-to-education",
+        "literacy",
+        "textbooks",
+        "pictures",
+        "dual-coding",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "david-livingstone-latin-grammar-spinning-jenny",
       "title": "David Livingstone: The Mill Boy Who Bought a Latin Grammar With His First Week's Wages and Read It Over the Spinning-Jenny",
