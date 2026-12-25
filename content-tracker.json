@@ -1,6 +1,33 @@
 {
   "blog": [
     {
+      "slug": "translation-ambiguity-one-word-two-translations",
+      "title": "The Word With Two Doors: What Translation Ambiguity Does to Your Flashcards",
+      "date": "2026-12-25",
+      "tags": [
+        "translation-ambiguity",
+        "one-to-many-mapping",
+        "form-ambiguity",
+        "meaning-ambiguity",
+        "bilingual-lexicon",
+        "translation-norms",
+        "prior-macwhinney-kroll",
+        "tokowicz-kroll",
+        "degani-tokowicz",
+        "degani-tseng-tokowicz",
+        "eddington-tokowicz",
+        "tokowicz-rice-ekves",
+        "lu-wu-dunlap-chen",
+        "michael-tokowicz-degani-smith",
+        "inhibitory-control",
+        "flashcards",
+        "deck-design",
+        "vocabulary",
+        "science",
+        "technique"
+      ]
+    },
+    {
       "slug": "metaphor-awareness-idiom-learning",
       "title": "Bite Someone's Head Off: What Metaphor Awareness Does for Idioms, and Where It Stops",
       "date": "2026-12-23",
@@ -1551,6 +1578,49 @@
     }
   ],
   "stories": [
+    {
+      "slug": "begum-rokeya-forbidden-bengali-english-ladyland",
+      "title": "Begum Rokeya: The Girl Forbidden Bengali and English, Who Learned Both After Dark and Wrote Ladyland",
+      "date": "2026-12-25",
+      "tags": [
+        "self-education",
+        "Bangladesh",
+        "Bengal",
+        "Rangpur",
+        "Pairaband",
+        "Bhagalpur",
+        "Calcutta",
+        "Kolkata",
+        "Bengali",
+        "English",
+        "Urdu",
+        "Arabic",
+        "Persian",
+        "purdah",
+        "zenana",
+        "mardana",
+        "women",
+        "autodidact",
+        "secret-education",
+        "Sultanas-Dream",
+        "Ladyland",
+        "utopia",
+        "science-fiction",
+        "Matichur",
+        "Padmarag",
+        "Abarodhbasini",
+        "Sakhawat-Memorial-School",
+        "Anjuman-e-Khawateen-e-Islam",
+        "Ibrahim-Saber",
+        "Karimunnesa",
+        "language-attrition",
+        "translation",
+        "barriers-to-education",
+        "history",
+        "language",
+        "perseverance"
+      ]
+    },
     {
       "slug": "comenius-orphan-started-school-at-sixteen",
       "title": "John Amos Comenius: The Orphan Who Started School at Sixteen and Taught Europe Its Languages",
